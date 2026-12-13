@@ -1,0 +1,23 @@
+# llama.cpp is downloaded by main2.py at runtime, not vendored.
+# The original repo committed 4,638 upstream files and ~40 Windows binaries;
+# none of it belongs in version control.
+llama.cpp/
+llama.cpp-src/
+*.exe
+*.dll
+
+# Model weights and converted artefacts. These are downloaded or produced by
+# the scripts; a git repository is the wrong place for hundreds of megabytes.
+*.gguf
+*.safetensors
+*.bin
+*.pt
+Qwen3-0.6B-hf/
+Qwen3-0.6B-GPTQ-W4A16/
+
+# Logs and caches
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
